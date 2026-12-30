@@ -48,7 +48,7 @@ The assignment uses a coffee shop scenario called **The Coffee Nook** to practic
 
 ## 🛠️ Tools Used
 - Python
-- Jupyter Notebook
+- Google Colab Notebook
 
 ## 🎯 Learning Objective
 
